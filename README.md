@@ -1,15 +1,14 @@
 # AST Code Explainer
 
 A small command-line tool that **explains Python code line by line in
-plain English**. Give it a Python file (or a snippet) and it tells you what
+plain English**. Give it a Python file and it tells you what
 each statement does: which variables are defined or updated, how many times a
 loop runs, what a function takes and returns, and so on.
 
-It was written for the *Programming Languages* course (project topic 4:
-*Code Explanation System*). The goal is to show how a program can be
+The goal is to show how a program can be
 analysed through its **syntax tree** instead of by running it.
 
-* Requires **Python 3.9+** (`ast.unparse` was added in 3.9).
+* Requires **Python 3.9+**
 * Uses **only the standard library**: nothing to install.
 * The code is **never executed**; it is only parsed and inspected.
 
