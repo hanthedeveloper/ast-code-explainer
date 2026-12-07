@@ -1,0 +1,9 @@
+# Runtime dependencies of this project.
+#
+# There are none: the program only uses Python's standard library
+# (ast, argparse, json, sys, collections, dataclasses, typing).
+# Python 3.9 or newer is required because ast.unparse() was added in 3.9.
+#
+# If you later add a library (for example "streamlit" for a web
+# interface), write one package per line below, like this:
+#   streamlit>=1.30

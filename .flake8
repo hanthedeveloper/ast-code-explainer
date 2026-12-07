@@ -1,0 +1,7 @@
+# Configuration for flake8, the Python style checker.
+# Run it from the project folder with:  python -m flake8 .
+[flake8]
+# The sample files are teaching material. One of them contains a
+# deliberate syntax error and another an unused import, so the style
+# checker should not complain about them.
+exclude = samples, .git, __pycache__, .venv, venv

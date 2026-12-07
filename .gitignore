@@ -1,0 +1,13 @@
+# Files and folders that Git should NOT track.
+
+# Python bytecode caches that Python creates automatically.
+__pycache__/
+*.pyc
+
+# Virtual environments (local copies of installed packages).
+.venv/
+venv/
+
+# Caches of type checkers and test runners.
+.mypy_cache/
+.pytest_cache/
